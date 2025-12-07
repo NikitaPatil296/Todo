@@ -1,0 +1,6 @@
+5
+TaskA 1
+TaskB 0
+TaskC 1
+TaskD 1
+Buy_cloths 0
